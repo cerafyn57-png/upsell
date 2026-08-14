@@ -1,0 +1,6 @@
+{
+  "name": "Kit Vendedora Rápida - Upsell & Downsell",
+  "description": "Página de Upsell de alta conversão para o Kit Vendedora Profissional com tema Dark & Gold, mockup 3D e sistema de Exit-Intent e Downsell.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
